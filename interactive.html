@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Азарова Елизавета</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div id="header-container"></div>
+    <script src="js/components/calculator/math.js"></script>
+    <script src="js/components/calculator/calculator.js"></script>
+    <main>
+    <div class="tools">
+    <div class="calculator">
+    <h2>Калькулятор</h2>
+
+    <select class="js-select-operation">
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="*">*</option>
+        <option value="/">/</option>
+    </select>
+    <input class="js-input-a" type="text" oninput="this.value=this.value.replace(/(?!^-)[^\d]|(?<=.)-/g,'')"  placeholder="Введите число">
+    <input class="js-input-b" type="text" oninput="this.value=this.value.replace(/(?!^-)[^\d]|(?<=.)-/g,'')"  placeholder="Введите число">
+
+    <button class="js-btn-result">
+        Посчитать
+    </button>
+
+    <p class="js-output">
+        Результат:
+    </p>
+    <script src="js/components/calculator/interactive.js"></script>
+    </div>
+    <div class="converter">
+        <h2>конвертер валют</h2>
+        <input class="js-value-input" type="number" min="0" onkeydown="return !['e','E','-','+'].includes(event.key)" placeholder="Введите рубли">
+
+        <select class="js-currency-selector">
+            <option value="usd">USD</option>
+            <option value="kzt">KZT</option>
+        </select>
+        <button class="js-btn2-result">Посчитать</button>
+
+    <p class="js-output2">
+        Результат:
+    </p>
+        <div class="js-output2"></div>
+        <script src="js/components/currensy/currensy.js"></script>
+        <script src="js/components/currensy/conventer.js"></script>
+        
+    </div>
+    </div>
+    </main>
+<div id="footer-container"></div>
+<script type="module" src="js/main.js"></script>
+ </body>
+ </html>

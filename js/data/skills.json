@@ -1,0 +1,22 @@
+[
+    {
+        "name": "HTML/CSS",
+        "level": "Средний",
+        "years": 1
+    },
+    {
+        "name": "JavaScript",
+        "level": "Средний",
+        "years": 1
+    },
+    {
+        "name": "Python",
+        "level": "Средний",
+        "years": 2
+    },
+    {
+        "name": "PowerPoint",
+        "level": "Продвинутый",
+        "years": 5
+    }
+]

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Азарова Елизавета</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="header-container"></div>
+
+    <main class="container">
+
+        <h1>Каталог игр</h1>
+
+        <p>
+            Видеоигры являются неотъемлемой частью моей жизни и одним из любимых увлечений.
+            Поэтому я решила представить в таблице часть игр, с которыми познакомилась за время своего увлечения.
+        </p>
+
+        <input type="text" id="game-search" placeholder="Поиск игры...">
+
+        <select id="game-sort">
+            <option value="title">По названию</option>
+            <option value="genre">По жанру</option>
+            <option value="platform">По платформе</option>
+            <option value="publisher">По издателю</option>
+        </select>
+
+        <div class="table-wrapper">
+            <table class="skills-table">
+                <thead>
+                    <tr>
+                        <th>Название</th>
+                        <th>Жанр</th>
+                        <th>Платформа</th>
+                        <th>Издатель</th>
+                    </tr>
+                </thead>
+
+                <tbody id="games-table"></tbody>
+            </table>
+        </div>
+
+    </main>
+
+    <div id="footer-container"></div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
